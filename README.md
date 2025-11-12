@@ -24,11 +24,11 @@ php -S localhost:8000
 
 **⚠️ Vercel NÃO funciona com PHP!** Use:
 
-- ✅ **Railway** (Recomendado): https://railway.app
+- ✅ **000webhost** (Grátis, fácil): https://000webhost.com
+- ✅ **Railway**: https://railway.app
 - ✅ **Render**: https://render.com
-- ✅ **000webhost**: https://000webhost.com
 
-Veja `DEPLOY.md` para instruções completas!
+**Para 000webhost:** Veja `000WEBHOST_SETUP.md` para guia completo!
 
 ## 🗄️ Configurar Banco de Dados
 
