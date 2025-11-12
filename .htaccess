@@ -1,0 +1,13 @@
+# Proteger arquivos sensíveis
+<FilesMatch "^(config\.php|\.htaccess|setup.*\.sql)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Segurança
+<IfModule mod_headers.c>
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>
+

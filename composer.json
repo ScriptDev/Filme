@@ -1,0 +1,15 @@
+{
+    "name": "sistema-avaliacao-filmes",
+    "description": "Sistema de Avaliação de Filmes em PHP",
+    "type": "project",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "files": [
+            "config.php",
+            "includes/funcoes.php"
+        ]
+    }
+}
+

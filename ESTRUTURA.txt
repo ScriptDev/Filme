@@ -1,0 +1,61 @@
+ESTRUTURA DO SISTEMA - ORGANIZAÇÃO MODULAR
+==========================================
+
+📁 api/                    → APIs (Backend)
+   ├── auth.php           → Autenticação
+   └── filmes.php          → CRUD de filmes
+
+📁 assets/                 → Recursos estáticos
+   ├── css/
+   │   └── style.css
+   └── js/
+       └── script.js
+
+📁 includes/               → Funções auxiliares
+   └── funcoes.php
+
+📁 views/                  → Templates HTML
+   ├── componentes/       → Componentes reutilizáveis
+   │   ├── header.php
+   │   ├── menu.php
+   │   └── footer.php
+   ├── login.php
+   ├── index.php
+   ├── cadastro.php
+   └── estatisticas.php
+
+📄 config.php              → Configurações e banco de dados
+📄 login.php               → Controlador: Login
+📄 index.php               → Controlador: Listagem
+📄 cadastro.php            → Controlador: Cadastro
+📄 estatisticas.php        → Controlador: Estatísticas
+
+📄 setup.sql               → SQL para Supabase
+📄 setup_mysql.sql         → SQL para MySQL local
+📄 EXECUTAR.bat            → Script para iniciar servidor
+📄 README.md               → Documentação
+
+==========================================
+FLUXO DE FUNCIONAMENTO:
+==========================================
+
+1. Usuário acessa: login.php
+   ↓
+2. Controlador verifica autenticação
+   ↓
+3. Inclui template: views/login.php
+   ↓
+4. Template usa componentes: header, menu, footer
+   ↓
+5. HTML final é enviado ao navegador
+
+==========================================
+VANTAGENS DA ESTRUTURA:
+==========================================
+
+✅ Modular - Componentes reutilizáveis
+✅ Organizado - Lógica separada de apresentação
+✅ Limpo - Apenas arquivos necessários
+✅ Fácil manutenção - Alterar em um lugar
+✅ Escalável - Fácil adicionar novas páginas
+
